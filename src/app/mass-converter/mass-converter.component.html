@@ -1,0 +1,31 @@
+<div class="converter-card">
+  <h2>🧪 Mass Converter</h2>
+
+  <input type="number" [(ngModel)]="value" placeholder="Enter value" />
+
+  <div class="unit-row">
+    <select [(ngModel)]="fromUnit">
+      <option value="kilogram">Kilogram</option>
+      <option value="gram">Gram</option>
+      <option value="milligram">Milligram</option>
+      <option value="tonne">Tonne</option>
+      <option value="pound">Pound</option>
+      <option value="ounce">Ounce</option>
+    </select>
+
+    <button class="swap-btn" (click)="swapUnits()">↔</button>
+
+    <select [(ngModel)]="toUnit">
+      <option value="kilogram">Kilogram</option>
+      <option value="gram">Gram</option>
+      <option value="milligram">Milligram</option>
+      <option value="tonne">Tonne</option>
+      <option value="pound">Pound</option>
+      <option value="ounce">Ounce</option>
+    </select>
+  </div>
+
+  <button class="convert-btn" (click)="convert()">Convert</button>
+
+  <div class="result">Result: {{ result }}</div>
+</div>

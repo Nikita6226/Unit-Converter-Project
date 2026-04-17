@@ -1,0 +1,30 @@
+<div class="converter-card">
+  <h2>⏱️ Time Converter</h2>
+
+  <input type="number" [(ngModel)]="value" placeholder="Enter value" />
+
+  <div class="unit-row">
+    <select [(ngModel)]="fromUnit">
+      <option value="millisecond">Millisecond</option>
+      <option value="second">Second</option>
+      <option value="minute">Minute</option>
+      <option value="hour">Hour</option>
+      <option value="day">Day</option>
+      <option value="week">Week</option>
+    </select>
+
+    <button class="swap-btn" (click)="swapUnits()">↔</button>
+
+    <select [(ngModel)]="toUnit">
+      <option value="millisecond">Millisecond</option>
+      <option value="second">Second</option>
+      <option value="minute">Minute</option>
+      <option value="hour">Hour</option>
+      <option value="day">Day</option>
+      <option value="week">Week</option>
+    </select>
+  </div>
+
+  <button class="convert-btn" (click)="convert()">Convert</button>
+  <div class="result">Result: {{ result }}</div>
+</div>

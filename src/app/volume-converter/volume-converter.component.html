@@ -1,0 +1,34 @@
+<div class="converter-card">
+  <h2>🧪 Volume Converter</h2>
+
+  <input type="number" [(ngModel)]="value" placeholder="Enter value" />
+
+  <div class="unit-row">
+    <select [(ngModel)]="fromUnit">
+      <option value="liter">Liter</option>
+      <option value="milliliter">Milliliter</option>
+      <option value="cubic_meter">Cubic Meter</option>
+      <option value="cubic_centimeter">Cubic Centimeter</option>
+      <option value="gallon">Gallon</option>
+      <option value="quart">Quart</option>
+      <option value="pint">Pint</option>
+      <option value="cup">Cup</option>
+    </select>
+
+    <button class="swap-btn" (click)="swapUnits()">↔</button>
+
+    <select [(ngModel)]="toUnit">
+      <option value="liter">Liter</option>
+      <option value="milliliter">Milliliter</option>
+      <option value="cubic_meter">Cubic Meter</option>
+      <option value="cubic_centimeter">Cubic Centimeter</option>
+      <option value="gallon">Gallon</option>
+      <option value="quart">Quart</option>
+      <option value="pint">Pint</option>
+      <option value="cup">Cup</option>
+    </select>
+  </div>
+
+  <button class="convert-btn" (click)="convert()">Convert</button>
+  <div class="result">Result: {{ result }}</div>
+</div>

@@ -1,0 +1,34 @@
+<div class="converter-card">
+  <h2>📏 Length Converter</h2>
+
+  <input type="number" [(ngModel)]="value" placeholder="Enter value" />
+
+  <div class="unit-row">
+    <select [(ngModel)]="fromUnit">
+      <option value="meter">Meter</option>
+      <option value="kilometer">Kilometer</option>
+      <option value="centimeter">Centimeter</option>
+      <option value="millimeter">Millimeter</option>
+      <option value="mile">Mile</option>
+      <option value="yard">Yard</option>
+      <option value="foot">Foot</option>
+      <option value="inch">Inch</option>
+    </select>
+
+    <button class="swap-btn" (click)="swapUnits()">↔</button>
+
+    <select [(ngModel)]="toUnit">
+      <option value="meter">Meter</option>
+      <option value="kilometer">Kilometer</option>
+      <option value="centimeter">Centimeter</option>
+      <option value="millimeter">Millimeter</option>
+      <option value="mile">Mile</option>
+      <option value="yard">Yard</option>
+      <option value="foot">Foot</option>
+      <option value="inch">Inch</option>
+    </select>
+  </div>
+
+  <button class="convert-btn" (click)="convert()">Convert</button>
+  <div class="result">Result: {{ result }}</div>
+</div>

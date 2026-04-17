@@ -1,0 +1,28 @@
+<div class="converter-card">
+  <h2>🚀 Speed Converter</h2>
+
+  <input type="number" [(ngModel)]="value" placeholder="Enter value" />
+
+  <div class="unit-row">
+    <select [(ngModel)]="fromUnit">
+      <option value="mps">m/s</option>
+      <option value="kmph">km/h</option>
+      <option value="mph">mph</option>
+      <option value="fps">ft/s</option>
+      <option value="knot">knot</option>
+    </select>
+
+    <button class="swap-btn" (click)="swapUnits()">↔</button>
+
+    <select [(ngModel)]="toUnit">
+      <option value="mps">m/s</option>
+      <option value="kmph">km/h</option>
+      <option value="mph">mph</option>
+      <option value="fps">ft/s</option>
+      <option value="knot">knot</option>
+    </select>
+  </div>
+
+  <button class="convert-btn" (click)="convert()">Convert</button>
+  <div class="result">Result: {{ result }}</div>
+</div>
